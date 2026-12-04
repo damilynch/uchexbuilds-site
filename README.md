@@ -1,26 +1,51 @@
 # UcheXBuilds
 
-**Smart workflows. Seamless operations. Built for healthcare and business productivity.**
+**Make remote healthcare work clearer by design.**
 
-Static HTML, CSS and vanilla JavaScript. No framework, package manager or build command is required. Cloudflare Pages publishes the repository root.
+UcheXBuilds is the parent brand for practical learning and workflow tools for remote healthcare administration. Its flagship product is the **Remote Healthcare Operations Hub**.
 
-## Upgrade branch
-The website refresh is being prepared on `site-upgrade`. Do not merge it into `main` until the owner approves the preview.
+- Public website: https://www.uchexbuilds.site/
+- Product Hub: https://hub.uchexbuilds.site/
+- Contact: assist@uchexbuilds.site
+- Marketing website repository: https://github.com/damilynch/uchexbuilds-site
+- Product repository: https://github.com/damilynch/remote-healthcare-operations-hub
 
-## Before enabling the waitlist or announcing launch
-- [x] Connect the waitlist form to the supplied Formspree endpoint. Submit a test and confirm delivery to `assist@uchexbuilds.site` before launch.
-- [ ] If desired, enable free Cloudflare Web Analytics and add the site token to the commented snippet in `index.html`.
-- [ ] Add the supplied founder portrait at `assets/images/founder-photo.jpg` and confirm the alt text. The source image is ready locally but has not yet been committed to this branch.
-- [ ] Review or replace `assets/images/og-image.svg` if a final sharing image is preferred.
-- [ ] Add the approved one-page `downloads/Patient-Intake-Checklist.pdf`; the existing checklist source was not present among the files available to this edit, so the download remains a placeholder until the correct PDF is added.
-- [ ] Edit the launch window in the sneak-peek section of `index.html`.
-- [ ] Replace the LinkedIn placeholder URL in `index.html`.
-- [ ] Review the privacy and terms drafts against actual services and applicable requirements.
-- [ ] Update the privacy notice with the selected form provider and retention details before collecting emails.
+## Relationship between the website and the Hub
 
-## Safety and content boundaries
-All examples use fictional data. Do not commit patient information or PHI. The toolkit provides operational education only; it does not replace clinical judgement, legal advice, regulatory certification or an organisation's approved policies.
+The marketing website explains the product, its audiences and how to get updates. The Hub is a separate application for professional learning, fictional workflow practice, practice readiness and team onboarding. Both sites link to one another.
 
-## Deployment
-- Build command: none
-- Output directory: repository root (`/`)
+## Technology and deployment
+
+- Static HTML, CSS and vanilla JavaScript.
+- No package manager or build step is required for the marketing website.
+- The repository is structured for static hosting. Confirm the active Cloudflare project and deployment target before changing hosting settings.
+- The live custom-domain deployment must be checked separately; a successful GitHub merge does not by itself prove that Cloudflare has published the latest version.
+
+## Current website assets
+
+- Official logo: `assets/images/uchexbuilds-logo.svg` and `assets/images/uchexbuilds-logo.png`
+- Current social preview artwork: `assets/images/og-image.svg`
+- Founder image: `assets/images/founder-small.jpg`
+- Patient intake checklist download: `downloads/Patient-Intake-Checklist.pdf`
+
+The requested 1200 × 630 PNG social-sharing asset and corresponding metadata update remain outstanding. Do not replace the official logo with an approximation.
+
+## Before public launch
+
+- [ ] Replace the visible founder-name and LinkedIn display placeholders with approved wording.
+- [ ] Confirm the launch announcement and release date.
+- [ ] Confirm the pricing/access wording before paid plans are announced.
+- [ ] Verify the waitlist and checklist-email forms deliver to the intended mailbox and that the privacy notice accurately describes retention and use.
+- [ ] Decide whether to enable Cloudflare Web Analytics and add the site token only after the active deployment configuration is confirmed.
+- [ ] Review the privacy notice and terms against the actual services, data flows and applicable requirements.
+- [ ] Add approved early-member feedback only with permission; do not publish fabricated testimonials.
+- [ ] Verify the direct PDF download and every local link.
+- [ ] Verify the live marketing website and Hub on desktop and mobile after deployment.
+
+## Product and safety boundaries
+
+The Hub is an educational and administrative workflow toolkit. It is not an EHR, patient portal, clinical decision tool, legal advice service, compliance certification or guarantee of reimbursement. All learning cases are fictional. Do not collect patient information, clinical records, payer credentials or EHR screenshots.
+
+## Build
+
+No build command is required. The intended static output is the repository root.

@@ -1,58 +1,42 @@
 # UcheXBuilds
 
-**Ideas into useful things. Built for everyday work.**
+**Useful ideas. Well-built tools.**
 
-UcheXBuilds is an independent digital product studio and the home for ideas, digital products and practical solutions. Products can serve different audiences and industries while sharing a common focus: make useful work easier to do.
+UcheXBuilds is an independent digital product studio creating practical digital products, workflow tools and business systems for everyday work.
 
-## Products
+## Public website
 
-- **Remote Healthcare Operations Hub** — an interactive toolkit for remote healthcare support professionals and practices. Product site: https://hub.uchexbuilds.site/
-- **UcheX Mobile Office** — a small-business digital office concept for organising staff activity, sales, expenses, stock, approvals and important records. This product is in development.
-- **Ideas in progress** — concepts and digital tools being explored and validated.
-
-## Brand and websites
-
-- Main brand website: https://www.uchexbuilds.site/
-- Product Hub: https://hub.uchexbuilds.site/
+- Main website: https://www.uchexbuilds.site/
+- Product 001 — Remote Healthcare Operations Hub: https://www.uchexbuilds.site/product-001.html
+- Product 002 — UcheX Mobile Office: https://www.uchexbuilds.site/product-002.html
+- Online Hub: https://hub.uchexbuilds.site/
 - Contact: assist@uchexbuilds.site
-- Marketing website repository: https://github.com/damilynch/uchexbuilds-site
-- Product Hub repository: https://github.com/damilynch/remote-healthcare-operations-hub
 
-The UcheXBuilds website is the parent brand home and product shelf. Individual products have their own pages or applications and link back to the main brand.
+## Product shelf
 
-## Technology and deployment
+- **Remote Healthcare Operations Hub:** an online learning and administrative workflow toolkit for remote healthcare support professionals, practices and training providers. The public product page states the intended Personal Edition one-time price of ₦15,000 and directs customers to confirm current package contents and delivery before payment.
+- **UcheX Mobile Office:** a small-business operations product in development. It is not open for pre-orders or payment.
+- **Studio projects:** additional ideas are researched and published when ready.
+
+## Reviews
+
+Customer feedback is requested by email. No customer testimonials are fabricated or published without permission.
+
+## Technology
 
 - Static HTML, CSS and vanilla JavaScript.
-- No package manager or build step is required for the marketing website.
-- The repository is structured for static hosting. Confirm the active Cloudflare project and deployment target before changing hosting settings.
-- A successful GitHub merge does not by itself prove that Cloudflare has published the latest version. Verify the live custom-domain deployment separately.
+- No package manager or build step is required.
+- Official logo assets are in `assets/images/`.
+- Sitemap: `sitemap.xml`.
 
-## Current website assets
+## Release and fulfilment notes
 
-- Official logo: `assets/images/uchexbuilds-logo.svg` and `assets/images/uchexbuilds-logo.png`
-- Social preview artwork: `assets/images/og-image.svg`
-- Founder image: `assets/images/founder-small.jpg`
-- Patient intake checklist download: `downloads/Patient-Intake-Checklist.pdf`
+A GitHub merge does not by itself prove that the live domain has deployed the latest version. Verify the live custom-domain deployment after changes are merged.
 
-The requested 1200 × 630 PNG social-sharing asset remains outstanding. Do not replace the official logo with an approximation.
+The Personal Edition's intended price is ₦15,000 one-time, with no mandatory monthly subscription. The current public product page routes order enquiries to email; a direct checkout and automated digital delivery are not connected in this repository. Do not describe an order as paid or fulfilled until payment and delivery are confirmed through the business's approved process.
 
-## Before wider public launch
-
-- [ ] Confirm final product descriptions, product availability and release status.
-- [ ] Confirm the pricing and access model for each paid product before publishing prices.
-- [ ] Verify the waitlist and checklist-email forms deliver to the intended mailbox and that the privacy notice accurately describes retention and use.
-- [ ] Decide whether to enable Cloudflare Web Analytics and add the site token only after the active deployment configuration is confirmed.
-- [ ] Review the privacy notice and terms against the actual services, data flows and applicable requirements.
-- [ ] Add approved early-member feedback only with permission; do not publish fabricated testimonials.
-- [ ] Verify the direct PDF download and every local link.
-- [ ] Verify the live marketing website and product sites on desktop and mobile after deployment.
+The website should not display fabricated customer reviews, unverified product claims or unsupported compliance statements. Product 002 must remain marked as in development until its working scope is complete and tested.
 
 ## Product boundaries
 
-The Remote Healthcare Operations Hub is an educational and administrative workflow toolkit. It is not an EHR, patient portal, clinical decision tool, legal advice service, compliance certification or guarantee of reimbursement. All learning cases are fictional. Do not collect patient information, clinical records, payer credentials or EHR screenshots.
-
-UcheX Mobile Office is a product concept in development. Do not describe it as a completed or production-ready business management system until its scope, features, testing and customer validation are complete.
-
-## Build
-
-No build command is required. The intended static output is the repository root.
+The Remote Healthcare Operations Hub is educational and administrative workflow support. It is not an EHR, patient portal, clinical decision tool, legal advice service, compliance certification or guarantee of reimbursement. All learning cases are fictional. Never enter real patient information, clinical records, payer credentials or EHR screenshots.

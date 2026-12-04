@@ -369,3 +369,5 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #1B43
 .review-panel p{font-size:.92rem}
 .review-note{grid-column:2;font:500 .65rem var(--font-mono);text-transform:uppercase;letter-spacing:.04em;color:var(--ink-muted);margin:0}
 @media(max-width:760px){.detail-grid,.offer-grid{grid-template-columns:1fr}.audience-grid{grid-template-columns:1fr}.faq-grid{grid-template-columns:1fr}.review-panel{grid-template-columns:38px 1fr}.review-mark{font-size:3.5rem}.review-note{grid-column:2}}
+
+@media(max-width:767px){.nav{flex-wrap:wrap;padding-block:8px}.nav nav{display:flex;flex-wrap:wrap;gap:2px 13px;font-size:.7rem}.nav nav a{min-height:34px}.nav nav .nav-cta{padding:0 11px}.product-hero{padding-block:54px}.detail-grid,.offer-grid{grid-template-columns:1fr}.audience-grid{grid-template-columns:1fr}.faq-grid{grid-template-columns:1fr}.review-panel{grid-template-columns:38px 1fr}.review-mark{font-size:3.5rem}.review-note{grid-column:2}}
